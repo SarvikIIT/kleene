@@ -1,0 +1,39 @@
+# date: 2026-12-25
+# cpu: 13th Gen Intel(R) Core(TM) i7-13700HX
+# kernel: 6.18.33.2-microsoft-standard-WSL2
+# compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0, Release (-O2)
+# re2: 20250805-1build3, pcre2: 10.46
+# note: measured inside WSL2, so compare the engines with each other, not with other machines
+workload,engine,n,outcome,detail,ns
+count_all,std::regex,1000,ok,,14240177
+count_all,std::regex,10000,ok,,1408956101
+count_all,std::regex,100000,crash,SIGSEGV,
+count_all,std::regex,1000000,crash,SIGSEGV,
+count_all,std::regex,10000000,crash,SIGSEGV,
+count_all,pcre2,1000,ok,,3915015
+count_all,pcre2,10000,ok,,354765730
+count_all,pcre2,100000,timeout,5 s,
+count_all,pcre2,1000000,timeout,5 s,
+count_all,pcre2-raised,1000,ok,,3974396
+count_all,pcre2-raised,10000,ok,,360725988
+count_all,pcre2-raised,100000,timeout,5 s,
+count_all,pcre2-raised,1000000,timeout,5 s,
+count_all,pcre2-jit,1000,ok,,191943
+count_all,pcre2-jit,10000,ok,,16807332
+count_all,pcre2-jit,100000,ok,,1633029164
+count_all,pcre2-jit,1000000,timeout,5 s,
+count_all,pcre2-jit,10000000,timeout,5 s,
+count_all,pcre2-jit-raised,1000,ok,,197620
+count_all,pcre2-jit-raised,10000,ok,,17806032
+count_all,pcre2-jit-raised,100000,ok,,1650873599
+count_all,pcre2-jit-raised,1000000,timeout,5 s,
+count_all,pcre2-jit-raised,10000000,timeout,5 s,
+count_all,re2,1000,ok,,789158
+count_all,re2,10000,ok,,65950794
+count_all,re2,100000,timeout,5 s,
+count_all,re2,1000000,timeout,5 s,
+count_all,kleene,1000,ok,,200501
+count_all,kleene,10000,ok,,1954853
+count_all,kleene,100000,ok,,19347117
+count_all,kleene,1000000,ok,,198784366
+count_all,kleene,10000000,ok,,2030463255

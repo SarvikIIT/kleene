@@ -1,0 +1,15 @@
+# date: 2026-12-25
+# cpu: 13th Gen Intel(R) Core(TM) i7-13700HX
+# kernel: 6.18.33.2-microsoft-standard-WSL2
+# compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0, Release (-O2)
+# re2: 20250805-1build3, pcre2: 10.46
+# note: measured inside WSL2, so compare the engines with each other, not with other machines
+# first 10 MB of the log; median of 11 rounds in which the methods take turns
+pattern,matches,one_by_one_mb_per_s,two_passes_mb_per_s,auto_mb_per_s,auto_switched
+literal,30555,1048.18,313.418,1028.66,0
+ipv4,71134,137.238,238.808,136.536,0
+api_call,28354,200.175,297.639,203.694,0
+ten_words,19122,214.711,317.334,211.332,0
+ing_words,30024,291.285,307.144,298.307,0
+status_5xx,5240,1518.68,345.777,1525.4,0
+date,71134,191.53,270.706,192.568,0

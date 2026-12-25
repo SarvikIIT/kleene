@@ -1,0 +1,17 @@
+# kleene only, 50 MB log, MB/s, median of 10 runs, one binary after the other on one core
+# start = before S1; S1 = byte classes and row offsets; S2 = literal prefix; S3 = (?i) and word boundaries
+mode,pattern,start,S1,S2,S3
+lines,literal,497,753,5936,5356
+count,literal,295,399,1245,1236
+lines,ipv4,3252,4101,4339,4143
+count,ipv4,129,146,145,138
+lines,api_call,485,693,699,655
+count,api_call,181,208,217,204
+lines,ten_words,389,556,578,499
+count,ten_words,186,225,231,219
+lines,ing_words,404,560,583,508
+count,ing_words,253,330,330,301
+lines,status_5xx,386,519,1369,1373
+count,status_5xx,344,489,1528,1628
+lines,date,1661,2221,1832,1962
+count,date,179,204,208,204

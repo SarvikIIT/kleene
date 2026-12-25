@@ -1,0 +1,28 @@
+# date: 2026-12-25
+# cpu: 13th Gen Intel(R) Core(TM) i7-13700HX
+# kernel: 6.18.33.2-microsoft-standard-WSL2
+# compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0, Release (-O2)
+# re2: 20250805-1build3, pcre2: 10.46
+# note: measured inside WSL2, so compare the engines with each other, not with other machines
+# median of 5 runs, taking turns with the other build
+pattern,engine,ns_per_line,cpp_allocations_per_line
+ipv4,std::regex,328.2,2
+ipv4,pcre2,128.6,
+ipv4,pcre2-jit,60.21,
+ipv4,re2,183.6,0
+ipv4,kleene,1481,28.92
+date,std::regex,469.5,2
+date,pcre2,377.8,
+date,pcre2-jit,36.65,
+date,re2,180.8,0
+date,kleene,837.9,24
+api_call,std::regex,2334,2
+api_call,pcre2,190,
+api_call,pcre2-jit,72.72,
+api_call,re2,211.4,0
+api_call,kleene,756.9,11.11
+request,std::regex,1561,2
+request,pcre2,162.1,
+request,pcre2-jit,94.48,
+request,re2,325.7,0
+request,kleene,3012,29

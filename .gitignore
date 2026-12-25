@@ -1,0 +1,7 @@
+/build/
+/bench/corpus/*.log
+.cache/
+compile_commands.json
+__pycache__/
+# Per-rule linter results: not for publication before the maintainers know (docs/07-linter.md)
+*.private.csv

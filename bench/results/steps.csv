@@ -1,0 +1,8 @@
+pattern,text,postmortem_steps,kleene_backtracker_steps,kleene_pike_steps
+.*.*=.*,x=x,23,40,54
+.*.*=.*,x=xx,33,61,71
+.*.*=.*,x=xxx,45,86,88
+.*.*=.*,x= and 20 x,555,1123,377
+.*.*=.*,20 x without =,4067,7546,229
+.*.*=.*;,x=x,90,121,53
+.*.*=.*;,x= and 20 x,5353,10001,376

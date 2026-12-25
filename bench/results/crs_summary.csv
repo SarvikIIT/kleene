@@ -1,0 +1,13 @@
+result,regexes
+total,339
+LINEAR,286
+POLYNOMIAL,36
+UNSUPPORTED,14
+SEVERE,3
+unsupported: \x{...} is not supported: use \xHH,9
+"unsupported: the only flag supported is i, for ignoring case; others are not supported",3
+unsupported: escape \z is not supported,1
+unsupported: escape \A is not supported,1
+"flagged, PCRE2 check: CONFIRMED (growth)",21
+"flagged, PCRE2 check: NOT CONFIRMED",15
+"flagged, PCRE2 check: CONFIRMED (limit)",3

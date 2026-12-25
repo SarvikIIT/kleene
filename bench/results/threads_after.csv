@@ -1,0 +1,24 @@
+# date: 2026-12-25
+# cpu: 13th Gen Intel(R) Core(TM) i7-13700HX
+# kernel: 6.18.33.2-microsoft-standard-WSL2
+# compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0, Release (-O2)
+# re2: 20250805-1build3, pcre2: 10.46
+# note: measured inside WSL2, so compare the engines with each other, not with other machines
+# median of 5 runs, taking turns with the other build
+call,who,threads,million_calls_per_s
+is_match,kleene shared,1,2.859
+is_match,kleene one each,1,2.892
+is_match,kleene shared,2,5.781
+is_match,kleene one each,2,5.777
+is_match,kleene shared,4,11.19
+is_match,kleene one each,4,11.38
+is_match,kleene shared,8,10.92
+is_match,kleene one each,8,10.61
+search,kleene shared,1,1.102
+search,kleene one each,1,1.013
+search,kleene shared,2,2.067
+search,kleene one each,2,2.044
+search,kleene shared,4,3.173
+search,kleene one each,4,3.788
+search,kleene shared,8,3.802
+search,kleene one each,8,4.316

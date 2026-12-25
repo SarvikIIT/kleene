@@ -1,0 +1,366 @@
+# date: 2026-12-25
+# cpu: 13th Gen Intel(R) Core(TM) i7-13700HX
+# kernel: 6.18.33.2-microsoft-standard-WSL2
+# compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0, Release (-O2)
+# re2: 20250805-1build3, pcre2: 10.46
+# note: measured inside WSL2, so compare the engines with each other, not with other machines
+workload,engine,n,outcome,detail,ns
+exponential,std::regex,5,ok,,869
+exponential,std::regex,6,ok,,1791
+exponential,std::regex,7,ok,,3754
+exponential,std::regex,8,ok,,7954
+exponential,std::regex,9,ok,,16592
+exponential,std::regex,10,ok,,35444
+exponential,std::regex,11,ok,,74523
+exponential,std::regex,12,ok,,165678
+exponential,std::regex,13,ok,,342788
+exponential,std::regex,14,ok,,718635
+exponential,std::regex,15,ok,,1531230
+exponential,std::regex,16,ok,,3260951
+exponential,std::regex,17,ok,,6889895
+exponential,std::regex,18,ok,,14544172
+exponential,std::regex,19,ok,,35297763
+exponential,std::regex,20,ok,,64462810
+exponential,std::regex,21,ok,,133943662
+exponential,std::regex,22,ok,,287612062
+exponential,std::regex,23,ok,,604347016
+exponential,std::regex,24,ok,,1201879137
+exponential,std::regex,25,ok,,2497501449
+exponential,std::regex,26,timeout,5 s,
+exponential,std::regex,27,timeout,5 s,
+exponential,pcre2,5,ok,,865
+exponential,pcre2,6,ok,,1605
+exponential,pcre2,7,ok,,3412
+exponential,pcre2,8,ok,,6706
+exponential,pcre2,9,ok,,12875
+exponential,pcre2,10,ok,,27111
+exponential,pcre2,11,ok,,58388
+exponential,pcre2,12,ok,,120594
+exponential,pcre2,13,ok,,227331
+exponential,pcre2,14,ok,,449309
+exponential,pcre2,15,ok,,933220
+exponential,pcre2,16,ok,,2028890
+exponential,pcre2,17,ok,,4055059
+exponential,pcre2,18,ok,,7624652
+exponential,pcre2,19,ok,,16641099
+exponential,pcre2,20,ok,,33545692
+exponential,pcre2,21,ok,,69072486
+exponential,pcre2,22,ok,,140063414
+exponential,pcre2,23,limit-hit,match limit exceeded,
+exponential,pcre2,24,limit-hit,match limit exceeded,
+exponential,pcre2,25,limit-hit,match limit exceeded,
+exponential,pcre2,26,limit-hit,match limit exceeded,
+exponential,pcre2,27,limit-hit,match limit exceeded,
+exponential,pcre2,28,limit-hit,match limit exceeded,
+exponential,pcre2,29,limit-hit,match limit exceeded,
+exponential,pcre2,30,limit-hit,match limit exceeded,
+exponential,pcre2-raised,5,ok,,800
+exponential,pcre2-raised,6,ok,,1537
+exponential,pcre2-raised,7,ok,,3405
+exponential,pcre2-raised,8,ok,,6149
+exponential,pcre2-raised,9,ok,,14150
+exponential,pcre2-raised,10,ok,,27033
+exponential,pcre2-raised,11,ok,,57545
+exponential,pcre2-raised,12,ok,,108626
+exponential,pcre2-raised,13,ok,,249735
+exponential,pcre2-raised,14,ok,,457222
+exponential,pcre2-raised,15,ok,,870495
+exponential,pcre2-raised,16,ok,,1828028
+exponential,pcre2-raised,17,ok,,3899290
+exponential,pcre2-raised,18,ok,,7424664
+exponential,pcre2-raised,19,ok,,15460876
+exponential,pcre2-raised,20,ok,,32310346
+exponential,pcre2-raised,21,ok,,67482311
+exponential,pcre2-raised,22,ok,,143250007
+exponential,pcre2-raised,23,ok,,299048363
+exponential,pcre2-raised,24,ok,,601811274
+exponential,pcre2-raised,25,ok,,1192033786
+exponential,pcre2-raised,26,ok,,2378406018
+exponential,pcre2-raised,27,ok,,4936557046
+exponential,pcre2-raised,28,timeout,5 s,
+exponential,pcre2-raised,29,timeout,5 s,
+exponential,pcre2-jit,5,ok,,555
+exponential,pcre2-jit,6,ok,,577
+exponential,pcre2-jit,7,ok,,909
+exponential,pcre2-jit,8,ok,,1737
+exponential,pcre2-jit,9,ok,,2753
+exponential,pcre2-jit,10,ok,,4874
+exponential,pcre2-jit,11,ok,,7575
+exponential,pcre2-jit,12,ok,,12660
+exponential,pcre2-jit,13,ok,,24392
+exponential,pcre2-jit,14,ok,,47119
+exponential,pcre2-jit,15,ok,,91603
+exponential,pcre2-jit,16,ok,,170917
+exponential,pcre2-jit,17,ok,,357154
+exponential,pcre2-jit,18,ok,,713985
+exponential,pcre2-jit,19,ok,,1434166
+exponential,pcre2-jit,20,ok,,2957009
+exponential,pcre2-jit,21,ok,,5893952
+exponential,pcre2-jit,22,limit-hit,match limit exceeded,
+exponential,pcre2-jit,23,limit-hit,match limit exceeded,
+exponential,pcre2-jit,24,limit-hit,match limit exceeded,
+exponential,pcre2-jit,25,limit-hit,match limit exceeded,
+exponential,pcre2-jit,26,limit-hit,match limit exceeded,
+exponential,pcre2-jit,27,limit-hit,match limit exceeded,
+exponential,pcre2-jit,28,limit-hit,match limit exceeded,
+exponential,pcre2-jit,29,limit-hit,match limit exceeded,
+exponential,pcre2-jit,30,limit-hit,match limit exceeded,
+exponential,pcre2-jit-raised,5,ok,,506
+exponential,pcre2-jit-raised,6,ok,,653
+exponential,pcre2-jit-raised,7,ok,,992
+exponential,pcre2-jit-raised,8,ok,,1836
+exponential,pcre2-jit-raised,9,ok,,2974
+exponential,pcre2-jit-raised,10,ok,,5449
+exponential,pcre2-jit-raised,11,ok,,9123
+exponential,pcre2-jit-raised,12,ok,,14944
+exponential,pcre2-jit-raised,13,ok,,27055
+exponential,pcre2-jit-raised,14,ok,,50781
+exponential,pcre2-jit-raised,15,ok,,89911
+exponential,pcre2-jit-raised,16,ok,,177229
+exponential,pcre2-jit-raised,17,ok,,336720
+exponential,pcre2-jit-raised,18,ok,,767877
+exponential,pcre2-jit-raised,19,ok,,1495217
+exponential,pcre2-jit-raised,20,ok,,3095310
+exponential,pcre2-jit-raised,21,ok,,6326304
+exponential,pcre2-jit-raised,22,ok,,11475465
+exponential,pcre2-jit-raised,23,ok,,24015323
+exponential,pcre2-jit-raised,24,ok,,54717337
+exponential,pcre2-jit-raised,25,ok,,101195558
+exponential,pcre2-jit-raised,26,ok,,183765747
+exponential,pcre2-jit-raised,27,ok,,439445621
+exponential,pcre2-jit-raised,28,ok,,810467954
+exponential,pcre2-jit-raised,29,ok,,1519751423
+exponential,pcre2-jit-raised,30,ok,,3035437584
+exponential,re2,5,ok,,2484
+exponential,re2,6,ok,,3123
+exponential,re2,7,ok,,4016
+exponential,re2,8,ok,,5295
+exponential,re2,9,ok,,6380
+exponential,re2,10,ok,,7766
+exponential,re2,11,ok,,9218
+exponential,re2,12,ok,,9976
+exponential,re2,13,ok,,12484
+exponential,re2,14,ok,,13492
+exponential,re2,15,ok,,16091
+exponential,re2,16,ok,,18553
+exponential,re2,17,ok,,19762
+exponential,re2,18,ok,,21782
+exponential,re2,19,ok,,24155
+exponential,re2,20,ok,,23421
+exponential,re2,21,ok,,25456
+exponential,re2,22,ok,,27119
+exponential,re2,23,ok,,28915
+exponential,re2,24,ok,,31956
+exponential,re2,25,ok,,36505
+exponential,re2,26,ok,,39757
+exponential,re2,27,ok,,42768
+exponential,re2,28,ok,,43173
+exponential,re2,29,ok,,46088
+exponential,re2,30,ok,,49133
+exponential,kleene,5,ok,,1165
+exponential,kleene,6,ok,,1524
+exponential,kleene,7,ok,,1966
+exponential,kleene,8,ok,,2385
+exponential,kleene,9,ok,,3016
+exponential,kleene,10,ok,,3384
+exponential,kleene,11,ok,,4096
+exponential,kleene,12,ok,,4896
+exponential,kleene,13,ok,,5865
+exponential,kleene,14,ok,,6621
+exponential,kleene,15,ok,,7047
+exponential,kleene,16,ok,,8272
+exponential,kleene,17,ok,,10301
+exponential,kleene,18,ok,,11031
+exponential,kleene,19,ok,,11511
+exponential,kleene,20,ok,,12413
+exponential,kleene,21,ok,,13982
+exponential,kleene,22,ok,,15885
+exponential,kleene,23,ok,,16605
+exponential,kleene,24,ok,,19593
+exponential,kleene,25,ok,,20664
+exponential,kleene,26,ok,,21076
+exponential,kleene,27,ok,,24140
+exponential,kleene,28,ok,,25401
+exponential,kleene,29,ok,,29080
+exponential,kleene,30,ok,,29878
+exponential,kleene-pike,5,ok,,1989
+exponential,kleene-pike,6,ok,,2118
+exponential,kleene-pike,7,ok,,2586
+exponential,kleene-pike,8,ok,,3287
+exponential,kleene-pike,9,ok,,3923
+exponential,kleene-pike,10,ok,,4751
+exponential,kleene-pike,11,ok,,5553
+exponential,kleene-pike,12,ok,,6548
+exponential,kleene-pike,13,ok,,7520
+exponential,kleene-pike,14,ok,,8674
+exponential,kleene-pike,15,ok,,10111
+exponential,kleene-pike,16,ok,,11278
+exponential,kleene-pike,17,ok,,12673
+exponential,kleene-pike,18,ok,,13986
+exponential,kleene-pike,19,ok,,15765
+exponential,kleene-pike,20,ok,,17168
+exponential,kleene-pike,21,ok,,18595
+exponential,kleene-pike,22,ok,,20285
+exponential,kleene-pike,23,ok,,22126
+exponential,kleene-pike,24,ok,,24032
+exponential,kleene-pike,25,ok,,26586
+exponential,kleene-pike,26,ok,,27851
+exponential,kleene-pike,27,ok,,29936
+exponential,kleene-pike,28,ok,,32782
+exponential,kleene-pike,29,ok,,34154
+exponential,kleene-pike,30,ok,,37023
+exponential,kleene-backtrack,5,ok,,1085
+exponential,kleene-backtrack,6,ok,,2043
+exponential,kleene-backtrack,7,ok,,3872
+exponential,kleene-backtrack,8,ok,,7930
+exponential,kleene-backtrack,9,ok,,16272
+exponential,kleene-backtrack,10,ok,,35833
+exponential,kleene-backtrack,11,ok,,64129
+exponential,kleene-backtrack,12,ok,,131753
+exponential,kleene-backtrack,13,ok,,274251
+exponential,kleene-backtrack,14,ok,,554882
+exponential,kleene-backtrack,15,ok,,1119645
+exponential,kleene-backtrack,16,ok,,2283397
+exponential,kleene-backtrack,17,ok,,4617685
+exponential,kleene-backtrack,18,ok,,9563831
+exponential,kleene-backtrack,19,ok,,19051717
+exponential,kleene-backtrack,20,ok,,40338691
+exponential,kleene-backtrack,21,ok,,95368195
+exponential,kleene-backtrack,22,ok,,164344097
+exponential,kleene-backtrack,23,ok,,327595635
+exponential,kleene-backtrack,24,ok,,664288054
+exponential,kleene-backtrack,25,ok,,1450002583
+exponential,kleene-backtrack,26,ok,,2841364242
+exponential,kleene-backtrack,27,timeout,5 s,
+exponential,kleene-backtrack,28,timeout,5 s,
+cloudflare_core,std::regex,10,ok,,1277
+cloudflare_core,std::regex,100,ok,,126214
+cloudflare_core,std::regex,1000,ok,,13344334
+cloudflare_core,std::regex,10000,ok,,1378587888
+cloudflare_core,std::regex,100000,crash,SIGSEGV,
+cloudflare_core,pcre2,10,ok,,672
+cloudflare_core,pcre2,100,ok,,34811
+cloudflare_core,pcre2,1000,ok,,3356807
+cloudflare_core,pcre2,10000,limit-hit,match limit exceeded,
+cloudflare_core,pcre2,100000,limit-hit,match limit exceeded,
+cloudflare_core,pcre2-raised,10,ok,,620
+cloudflare_core,pcre2-raised,100,ok,,34709
+cloudflare_core,pcre2-raised,1000,ok,,3344499
+cloudflare_core,pcre2-raised,10000,ok,,331603691
+cloudflare_core,pcre2-raised,100000,timeout,5 s,
+cloudflare_core,pcre2-jit,10,ok,,573
+cloudflare_core,pcre2-jit,100,ok,,3856
+cloudflare_core,pcre2-jit,1000,ok,,162073
+cloudflare_core,pcre2-jit,10000,ok,,15954092
+cloudflare_core,pcre2-jit,100000,ok,,1569905015
+cloudflare_core,pcre2-jit-raised,10,ok,,571
+cloudflare_core,pcre2-jit-raised,100,ok,,3935
+cloudflare_core,pcre2-jit-raised,1000,ok,,167796
+cloudflare_core,pcre2-jit-raised,10000,ok,,16419154
+cloudflare_core,pcre2-jit-raised,100000,ok,,1575540611
+cloudflare_core,re2,10,ok,,631
+cloudflare_core,re2,100,ok,,649
+cloudflare_core,re2,1000,ok,,640
+cloudflare_core,re2,10000,ok,,631
+cloudflare_core,re2,100000,ok,,676
+cloudflare_core,kleene,10,ok,,372
+cloudflare_core,kleene,100,ok,,373
+cloudflare_core,kleene,1000,ok,,367
+cloudflare_core,kleene,10000,ok,,377
+cloudflare_core,kleene,100000,ok,,384
+cloudflare_core,kleene-pike,10,ok,,1306
+cloudflare_core,kleene-pike,100,ok,,8942
+cloudflare_core,kleene-pike,1000,ok,,85293
+cloudflare_core,kleene-pike,10000,ok,,881047
+cloudflare_core,kleene-pike,100000,ok,,8661667
+cloudflare_core,kleene-backtrack,10,ok,,1368
+cloudflare_core,kleene-backtrack,100,ok,,68204
+cloudflare_core,kleene-backtrack,1000,ok,,6379019
+cloudflare_core,kleene-backtrack,10000,ok,,623430925
+cloudflare_core,kleene-backtrack,100000,timeout,5 s,
+cloudflare_full,std::regex,10,cannot-compile,Mismatched '(' and ')' in regular expression,
+cloudflare_full,pcre2,10,ok,,861
+cloudflare_full,pcre2,100,ok,,37592
+cloudflare_full,pcre2,1000,ok,,3345553
+cloudflare_full,pcre2,10000,limit-hit,match limit exceeded,
+cloudflare_full,pcre2,100000,limit-hit,match limit exceeded,
+cloudflare_full,pcre2-raised,10,ok,,1067
+cloudflare_full,pcre2-raised,100,ok,,39006
+cloudflare_full,pcre2-raised,1000,ok,,3569135
+cloudflare_full,pcre2-raised,10000,ok,,358725923
+cloudflare_full,pcre2-raised,100000,timeout,5 s,
+cloudflare_full,pcre2-jit,10,ok,,1101
+cloudflare_full,pcre2-jit,100,ok,,4062
+cloudflare_full,pcre2-jit,1000,ok,,162455
+cloudflare_full,pcre2-jit,10000,ok,,15358933
+cloudflare_full,pcre2-jit,100000,ok,,1569823478
+cloudflare_full,pcre2-jit-raised,10,ok,,1147
+cloudflare_full,pcre2-jit-raised,100,ok,,4028
+cloudflare_full,pcre2-jit-raised,1000,ok,,162555
+cloudflare_full,pcre2-jit-raised,10000,ok,,16011014
+cloudflare_full,pcre2-jit-raised,100000,ok,,1575536084
+cloudflare_full,re2,10,ok,,1249
+cloudflare_full,re2,100,ok,,1361
+cloudflare_full,re2,1000,ok,,1355
+cloudflare_full,re2,10000,ok,,1286
+cloudflare_full,re2,100000,ok,,1288
+cloudflare_full,kleene,10,ok,,1534
+cloudflare_full,kleene,100,ok,,1545
+cloudflare_full,kleene,1000,ok,,1685
+cloudflare_full,kleene,10000,ok,,1662
+cloudflare_full,kleene,100000,ok,,1642
+cloudflare_full,kleene-pike,10,ok,,2729
+cloudflare_full,kleene-pike,100,ok,,12057
+cloudflare_full,kleene-pike,1000,ok,,106090
+cloudflare_full,kleene-pike,10000,ok,,1014355
+cloudflare_full,kleene-pike,100000,ok,,10152073
+cloudflare_full,kleene-backtrack,10,ok,,1867
+cloudflare_full,kleene-backtrack,100,ok,,67398
+cloudflare_full,kleene-backtrack,1000,ok,,6813332
+cloudflare_full,kleene-backtrack,10000,ok,,674309040
+cloudflare_full,kleene-backtrack,100000,timeout,5 s,
+cloudflare_nomatch,std::regex,10,ok,,3793
+cloudflare_nomatch,std::regex,100,ok,,4891287
+cloudflare_nomatch,std::regex,1000,ok,,4442083050
+cloudflare_nomatch,std::regex,10000,timeout,5 s,
+cloudflare_nomatch,std::regex,100000,crash,SIGSEGV,
+cloudflare_nomatch,pcre2,10,ok,,47
+cloudflare_nomatch,pcre2,100,ok,,45
+cloudflare_nomatch,pcre2,1000,ok,,49
+cloudflare_nomatch,pcre2,10000,ok,,120
+cloudflare_nomatch,pcre2,100000,ok,,876
+cloudflare_nomatch,pcre2-raised,10,ok,,44
+cloudflare_nomatch,pcre2-raised,100,ok,,46
+cloudflare_nomatch,pcre2-raised,1000,ok,,49
+cloudflare_nomatch,pcre2-raised,10000,ok,,120
+cloudflare_nomatch,pcre2-raised,100000,ok,,867
+cloudflare_nomatch,pcre2-jit,10,ok,,456
+cloudflare_nomatch,pcre2-jit,100,ok,,153
+cloudflare_nomatch,pcre2-jit,1000,ok,,460
+cloudflare_nomatch,pcre2-jit,10000,ok,,572
+cloudflare_nomatch,pcre2-jit,100000,ok,,2833
+cloudflare_nomatch,pcre2-jit-raised,10,ok,,162
+cloudflare_nomatch,pcre2-jit-raised,100,ok,,148
+cloudflare_nomatch,pcre2-jit-raised,1000,ok,,441
+cloudflare_nomatch,pcre2-jit-raised,10000,ok,,593
+cloudflare_nomatch,pcre2-jit-raised,100000,ok,,2930
+cloudflare_nomatch,re2,10,ok,,649
+cloudflare_nomatch,re2,100,ok,,744
+cloudflare_nomatch,re2,1000,ok,,1589
+cloudflare_nomatch,re2,10000,ok,,11041
+cloudflare_nomatch,re2,100000,ok,,105098
+cloudflare_nomatch,kleene,10,ok,,319
+cloudflare_nomatch,kleene,100,ok,,471
+cloudflare_nomatch,kleene,1000,ok,,2124
+cloudflare_nomatch,kleene,10000,ok,,19184
+cloudflare_nomatch,kleene,100000,ok,,174384
+cloudflare_nomatch,kleene-pike,10,ok,,822
+cloudflare_nomatch,kleene-pike,100,ok,,6278
+cloudflare_nomatch,kleene-pike,1000,ok,,62785
+cloudflare_nomatch,kleene-pike,10000,ok,,671517
+cloudflare_nomatch,kleene-pike,100000,ok,,6685144
+cloudflare_nomatch,kleene-backtrack,10,ok,,4908
+cloudflare_nomatch,kleene-backtrack,100,ok,,2523725
+cloudflare_nomatch,kleene-backtrack,1000,ok,,2145770275
+cloudflare_nomatch,kleene-backtrack,10000,timeout,5 s,
+cloudflare_nomatch,kleene-backtrack,100000,timeout,5 s,
